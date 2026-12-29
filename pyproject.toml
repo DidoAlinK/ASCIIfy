@@ -1,0 +1,29 @@
+[project]
+name = "3-ascii-art-style"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "DidoAlinK", email = "Nekkaaali225@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.5.5",
+    "pillow>=13.0.0",
+]
+
+[project.scripts]
+3-ascii-art-style = "_3_ascii_art_style:main"
+
+[tool.uv.build-backend]
+module-name = "_3_ascii_art_style"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]
